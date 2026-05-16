@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission of SR Public School</title>
+    <link rel="stylesheet" href="CSS/admissionform.css">
+</head>
+<body>
+    <div></div>
+    <div></div>
+    <!-- admission form -->
+<div class="form-container">
+    <h1>SR Public School Orai Jalaun</h1>
+    <h2>New Student Registration form</h2>
+    <form action="sucessfulregistration.html">
+        <input type="text" placeholder="Student Name" required>
+        <input type="text" placeholder="Father's Name" required>
+        <input type="text" placeholder="Mother's Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="tel" placeholder="Phone Number" pattern="[0-9]{10}" required>
+        <input type="text" placeholder="Location" required>
+
+        <div class="gender">
+            <label><input type="radio" name="gender"> Male</label>
+            <label><input type="radio" name="gender"> Female</label>
+        </div>
+
+        <select required>
+            <option value="">Select Class</option>
+            <option>1st</option>
+            <option>2nd</option>
+            <option>3rd</option>
+            <option>4th</option>
+            <option>5th</option>
+            <option>6th</option>
+            <option>7th</option>
+            <option>8th</option>
+            <option>9th</option>
+            <option>10th</option>
+            <option>11th</option>
+            <option>12th</option>
+        </select>
+        <button type="submit">Submit </button>
+    </form>
+</div>
+</body>
+</html>

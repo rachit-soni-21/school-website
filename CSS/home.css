@@ -1,0 +1,269 @@
+/* restart point */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins',sans-serif;
+}
+
+h1{
+    font-size: 3rem;
+}
+
+h2{
+    font-size: 2rem;
+}
+
+h3{
+    font-size: 2rem;
+}
+
+p{
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.5rem;
+    line-height: 1.5rem;
+}
+
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* max-time uses */
+.flex{
+    display: flex;
+    text-align: center;
+}
+
+.container{
+    max-width: 1180px;
+    margin-inline: auto;
+    padding-inline: 20px;
+}
+.primary-button{
+    background-color: rgb(239, 103, 54);
+    border-radius: 15px;
+    font-weight: 700;
+    color: white;
+    padding: 12px 24px;
+    transition: 0.2s ease-out;
+}
+.primary-button:hover{
+    background-color:  rgb(197, 61, 12);
+}
+.hover-link{
+    color:rgb(255, 255, 255);
+    transition: 0.2s ease-out;
+}
+
+.hover-link:hover{
+    color: rgb(55, 55, 227);
+}
+/* top banner */
+.top-banner{
+    background-image: url(../Images/topimage.jpg);
+    background-color: rgb(77, 77, 210);
+    background-size: 300px ;
+    
+}
+.small-bold-text{
+    font-size: 1rem;
+    font-weight: 700;
+    color: white;
+    padding: 15px 30px;
+    text-align: center;
+}
+/* school name */
+.heading1{
+    margin-top: 10px;
+    /* background-color: rgb(108, 108, 235); */
+}
+.logo_name{
+    display: flex;
+}
+/* .img_school{
+    border: 1px solid rgb(108, 108, 235);
+} */
+.sr_public{
+    margin-left: 20px;
+    padding-top: 20px;
+}
+/* nav bar */
+.navbar{
+    margin-top: 20px;
+}
+ul{
+    justify-content: space-between;
+    background: rgb(239, 103, 54);
+    max-width: auto;
+    height: 40px;
+}
+li{
+    list-style: none;
+    font-size: 20px;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+
+/* random image */
+.random-img{
+    width: 1140px;
+}
+/* header-section */
+header{
+    margin-top: 50px;
+    padding-inline: 20px;
+}
+
+.header-section{
+    justify-content: center;
+    gap: 60px;
+}
+.header-left-side{
+    text-align: left;
+}
+.header-left-side h1{
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+.header-left-side p{
+    line-height: 2rem;
+}
+.read-more{
+    margin-top: 20px;
+}
+.header-right-side img{
+    width: 600px;
+    margin-top: 70px;
+    height: 1000px;
+}
+
+/* teacher-img */
+.teacher-img img{
+    max-width: 1180px;
+    height: 700px;
+}
+
+/* facilities */
+.facilities{
+    text-align: center;
+    margin-block: 50px;
+}
+.feature-area{
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 20px;
+}
+.feature-card{
+    flex-direction: column;
+    max-width: 30%;
+    gap: 20px;
+    border-radius: 20px;
+    background-color: rgb(165, 165, 238);
+    border-radius: 30px;
+}
+.feature-card p{
+    font-size: 1rem;
+    padding-bottom: 20px;
+}
+.feature-card img{
+    display: block;
+    margin-inline: auto;
+    width: 50%;
+}
+.feature-card h3{
+    color:  rgb(239, 103, 54);
+}
+ /* gallery */
+
+.gallery-heading{
+    margin-block: 30px;
+}
+.gallery-top-heading{
+    color:  rgb(55, 55, 227);
+    text-align: center;
+    font-size: 3rem;
+}
+.gallery-low-heading{
+    color: rgb(187, 113, 113);
+    text-align: center;
+    font-size: 1rem;
+    padding-top: 15px;
+}
+.gallery-images img{
+    padding-inline: 5px;
+    flex-wrap: wrap;
+    max-width: 25%;
+    display: inline-block;
+    cursor: pointer;
+}
+
+/* Modal Background */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    padding-top: 150px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.9);
+}
+
+/* Full Image */
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 90%;
+    max-width: 900px;
+}
+
+/* Close Button */
+.close {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* footer */
+.footer-part{
+    flex-direction: column;
+    gap: 30px;
+    color: white;
+}
+.footer-area{
+    margin-top: 50px;
+    padding-top: 120px;
+    padding-inline: 20px;
+    padding-bottom: 20px;
+    background-color: #183b54;
+    margin-bottom: 50px;
+}
+
+.footer-part p{
+    color: white;
+    margin-top: 20px;
+}
+
+.last-footer{
+    justify-content: center;
+    padding-inline: 40px;
+    margin-top: 10px;
+    background-color: rgba(0, 0, 0, 0.821);
+}
+.last-footer p{
+    color: white;
+    font-size: 1rem;
+    margin-left: 50px;
+    margin-right: 60px;
+    margin-top: 10px;
+}

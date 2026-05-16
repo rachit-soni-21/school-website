@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>welcome page</title>
+    <link rel="stylesheet" href="CSS/index.css">
+</head>
+<body>
+    <!-- top bannerr -->
+    <div class="top-banner">
+        <div class="container">
+            <div class="small-bold-text">Welcome to my website S.R.P.S</div>
+        </div>
+    </div>
+    <!-- school name -->
+    <div class="heading1 flex">
+        <div class="container">
+            <div class="logo_name">
+                <img class="img_school" src="Images\school_logo.jpg" alt="school_logo" height="75px" width="90px">
+                <h1 class="sr_public" style="display: inline-block;">SR Public School Orai Jalaun Kalpi Road </h3>
+            </div>
+        </div>
+    </div>
+
+    <div class="login-box container">
+        <h2>Welcome</h2>
+
+        <input type="text" id="username" placeholder="User Name" required>
+        <input type="password" id="password" placeholder="Enter Password" required>
+
+        <button onclick="login()">Login</button>
+
+        <p id="message"></p>
+        <script>
+            function login(){
+                // correct logindetails
+                var correctUsername = "rachitsoni";
+                var correctPassword = "123456789";
+                
+                // userinput
+                var user = document.getElementById("username").value;
+                var password = document.getElementById("password").value;
+
+                // check
+                if(user==correctUsername && password==correctPassword)
+                {
+                    document.getElementById("message").innerHTML = "Login Successful!";
+                    document.getElementById("message").style.color="green";
+                    window.location.href = "home.html";
+                }
+                else
+                {
+                   document.getElementById("message").innerHTML = "Invalid Username and Password!";
+                    document.getElementById("message").style.color="red"; 
+                }
+            }
+        </script>
+
+        <div class="signup">
+            New User? <a href="signup.html">Sign Up</a>
+        </div>
+    </div>
+    
+</body>
+</html>
